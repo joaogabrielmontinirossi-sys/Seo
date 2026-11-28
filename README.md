@@ -9,6 +9,9 @@ Plugin que analisa e **corrige automaticamente** o SEO e a legibilidade de posts
 
 **Versão web:** https://joaogabrielmontinirossi-sys.github.io/Seo/ faz a mesma análise direto no navegador (sem servidor: o texto não sai do seu computador) e oferece o plugin para download.
 
+
+<p align="center"><a href="https://joaogabrielmontinirossi-sys.github.io/Seo/"><img src="https://raw.githubusercontent.com/joaogabrielmontinirossi-sys/workspace/main/docs/prints/seo.png" alt="Print da versão web do SEO & Legibilidade"></a></p>
+
 ## Instalação
 
 1. Copie esta pasta para `wp-content/plugins/seo-legibilidade/` (ou compacte em `.zip` e envie em **Plugins → Adicionar novo → Enviar plugin**).
